@@ -1,0 +1,50 @@
+{
+  "USER#1": {
+    "user_id": "USER#1",
+    "email": "demo@moviemagic.com",
+    "username": "demo",
+    "full_name": "Demo User",
+    "password_hash": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea",
+    "created_at": "2026-03-09"
+  },
+  "USER#2": {
+    "user_id": "USER#2",
+    "email": "user@example.com",
+    "username": "john",
+    "full_name": "John Doe",
+    "password_hash": "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8",
+    "created_at": "2026-03-09"
+  },
+  "USER#3": {
+    "user_id": "USER#3",
+    "email": "testuser@example.com",
+    "username": "testuser",
+    "full_name": "Test User",
+    "password_hash": "7e6e0c3079a08c5cc6036789b57e951f65f82383913ba1a49ae992544f1b4b6e",
+    "created_at": "2026-03-09 22:41:17"
+  },
+  "USER#4": {
+    "user_id": "USER#4",
+    "email": "kalee@gmail.com",
+    "username": "kaleetamil",
+    "full_name": "kalee",
+    "password_hash": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+    "created_at": "2026-03-09 22:43:58"
+  },
+  "USER#5": {
+    "user_id": "USER#5",
+    "email": "prabhakaran20@gmail.com",
+    "username": "prabhakaran",
+    "full_name": "prabhakaran",
+    "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "created_at": "2026-03-10 12:19:29"
+  },
+  "USER#6": {
+    "user_id": "USER#6",
+    "email": "shri20@gmail.com",
+    "username": "Shri",
+    "full_name": "Shrimitha",
+    "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "created_at": "2026-03-10 12:49:48"
+  }
+}

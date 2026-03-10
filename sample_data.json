@@ -1,0 +1,255 @@
+{
+  "movies": [
+    {
+      "id": "MOVIE#action-001",
+      "title": "Dune: Awakening",
+      "description": "An epic sci-fi action thriller set on a desert planet",
+      "genre": "Action",
+      "duration": 165,
+      "rating": "9.2",
+      "release_date": "2026-03-01",
+      "poster_url": "https://via.placeholder.com/300x450?text=Dune+Awakening"
+    },
+    {
+      "id": "MOVIE#action-002",
+      "title": "Midnight Chase",
+      "description": "High-octane action with international espionage",
+      "genre": "Action",
+      "duration": 128,
+      "rating": "8.6",
+      "release_date": "2026-03-05",
+      "poster_url": "https://via.placeholder.com/300x450?text=Midnight+Chase"
+    },
+    {
+      "id": "MOVIE#action-003",
+      "title": "Thunderstrike",
+      "description": "An intense action-packed thriller with stunning visuals",
+      "genre": "Action",
+      "duration": 142,
+      "rating": "8.4",
+      "release_date": "2026-03-08",
+      "poster_url": "https://via.placeholder.com/300x450?text=Thunderstrike"
+    },
+    {
+      "id": "MOVIE#comedy-001",
+      "title": "Office Chaos",
+      "description": "A hilarious comedy about workplace mishaps",
+      "genre": "Comedy",
+      "duration": 105,
+      "rating": "8.1",
+      "release_date": "2026-03-02",
+      "poster_url": "https://via.placeholder.com/300x450?text=Office+Chaos"
+    },
+    {
+      "id": "MOVIE#comedy-002",
+      "title": "Love at First Laugh",
+      "description": "Romantic comedy set in a small coastal town",
+      "genre": "Comedy",
+      "duration": 98,
+      "rating": "7.9",
+      "release_date": "2026-03-10",
+      "poster_url": "https://via.placeholder.com/300x450?text=Love+at+First+Laugh"
+    },
+    {
+      "id": "MOVIE#drama-001",
+      "title": "The Last Letter",
+      "description": "A touching drama about family reunion and forgiveness",
+      "genre": "Drama",
+      "duration": 132,
+      "rating": "8.7",
+      "release_date": "2026-03-03",
+      "poster_url": "https://via.placeholder.com/300x450?text=The+Last+Letter"
+    },
+    {
+      "id": "MOVIE#drama-002",
+      "title": "Echoes of Tomorrow",
+      "description": "A powerful drama exploring human connections",
+      "genre": "Drama",
+      "duration": 128,
+      "rating": "8.5",
+      "release_date": "2026-03-12",
+      "poster_url": "https://via.placeholder.com/300x450?text=Echoes+of+Tomorrow"
+    },
+    {
+      "id": "MOVIE#scifi-001",
+      "title": "Space: The Final Frontier",
+      "description": "An epic sci-fi adventure to the edge of the universe",
+      "genre": "Sci-Fi",
+      "duration": 158,
+      "rating": "9.1",
+      "release_date": "2026-03-04",
+      "poster_url": "https://via.placeholder.com/300x450?text=Space+Final+Frontier"
+    },
+    {
+      "id": "MOVIE#scifi-002",
+      "title": "Cyber Nexus",
+      "description": "A mind-bending sci-fi thriller in a digital world",
+      "genre": "Sci-Fi",
+      "duration": 145,
+      "rating": "8.8",
+      "release_date": "2026-03-15",
+      "poster_url": "https://via.placeholder.com/300x450?text=Cyber+Nexus"
+    },
+    {
+      "id": "MOVIE#horror-001",
+      "title": "The Midnight Hour",
+      "description": "A spine-chilling horror film with supernatural twists",
+      "genre": "Horror",
+      "duration": 112,
+      "rating": "7.8",
+      "release_date": "2026-03-06",
+      "poster_url": "https://via.placeholder.com/300x450?text=The+Midnight+Hour"
+    },
+    {
+      "id": "MOVIE#horror-002",
+      "title": "Shadows of Fear",
+      "description": "Terrifying supernatural horror experience",
+      "genre": "Horror",
+      "duration": 108,
+      "rating": "7.6",
+      "release_date": "2026-03-18",
+      "poster_url": "https://via.placeholder.com/300x450?text=Shadows+of+Fear"
+    },
+    {
+      "id": "MOVIE#animation-001",
+      "title": "Beyond the Stars",
+      "description": "An animated adventure for the whole family",
+      "genre": "Animation",
+      "duration": 92,
+      "rating": "8.3",
+      "release_date": "2026-03-07",
+      "poster_url": "https://via.placeholder.com/300x450?text=Beyond+the+Stars"
+    },
+    {
+      "id": "MOVIE#romance-001",
+      "title": "Under the Moonlight",
+      "description": "A beautiful romantic drama with stunning cinematography",
+      "genre": "Romance",
+      "duration": 135,
+      "rating": "8.4",
+      "release_date": "2026-03-09",
+      "poster_url": "https://via.placeholder.com/300x450?text=Under+the+Moonlight"
+    }
+  ],
+  "theaters": [
+    {
+      "id": "THEATER#ny-001",
+      "name": "PVR Cinemas - Times Square",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 500
+    },
+    {
+      "id": "THEATER#ny-002",
+      "name": "IMAX Theater - Midtown",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 450
+    },
+    {
+      "id": "THEATER#ny-003",
+      "name": "Regal Cinemas - Downtown",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 380
+    },
+    {
+      "id": "THEATER#ny-004",
+      "name": "AMC Premier - Broadway",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 520
+    },
+    {
+      "id": "THEATER#ny-005",
+      "name": "Cineplex - Upper West Side",
+      "city": "New York",
+      "state": "NY",
+      "capacity": 320
+    },
+    {
+      "id": "THEATER#la-001",
+      "name": "ArcLight Cinerama",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 480
+    },
+    {
+      "id": "THEATER#la-002",
+      "name": "Alamo Drafthouse - Downtown LA",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 350
+    },
+    {
+      "id": "THEATER#la-003",
+      "name": "AMC Burbank 16",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 420
+    },
+    {
+      "id": "THEATER#la-004",
+      "name": "Regal LA Live",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 390
+    },
+    {
+      "id": "THEATER#la-005",
+      "name": "Cinemark Beverly Hills",
+      "city": "Los Angeles",
+      "state": "CA",
+      "capacity": 340
+    },
+    {
+      "id": "THEATER#chi-001",
+      "name": "Alamo Drafthouse - Chicago",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 400
+    },
+    {
+      "id": "THEATER#chi-002",
+      "name": "AMC River East 21",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 460
+    },
+    {
+      "id": "THEATER#chi-003",
+      "name": "Regal Chicago Downtown",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 380
+    },
+    {
+      "id": "THEATER#chi-004",
+      "name": "Cinemark Lincoln Park",
+      "city": "Chicago",
+      "state": "IL",
+      "capacity": 320
+    },
+    {
+      "id": "THEATER#sf-001",
+      "name": "Alamo Drafthouse - San Francisco",
+      "city": "San Francisco",
+      "state": "CA",
+      "capacity": 380
+    },
+    {
+      "id": "THEATER#sf-002",
+      "name": "AMC Van Ness 14",
+      "city": "San Francisco",
+      "state": "CA",
+      "capacity": 410
+    },
+    {
+      "id": "THEATER#sf-003",
+      "name": "Cinemark SF Marina",
+      "city": "San Francisco",
+      "state": "CA",
+      "capacity": 330
+    }
+  ]
+}
